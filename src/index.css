@@ -1,0 +1,41 @@
+/* ============================================================
+   index.css — Global styles
+   This file is auto-imported in main.jsx
+   ============================================================ */
+
+/* Tailwind v4 — only needs this one line, no config file needed */
+@import "tailwindcss";
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background-color: #020202;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Custom gold scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #f0a500;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6b00;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
