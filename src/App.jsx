@@ -1,33 +1,33 @@
 // ============================================================
 // App.jsx — Root component
-// Controls the intro → hero transition
-// ============================================================
-// HOW IT WORKS:
-// 1. showHero starts as false
-// 2. Intro component plays the car animation
-// 3. After 5 seconds Intro calls onComplete()
-// 4. onComplete sets showHero to true
-// 5. Hero component fades in
+// Controls intro → portfolio transition
+// All sections are imported and rendered here
 // ============================================================
 
 import { useState } from "react";
 import Intro from "./components/Intro";
 import Hero from "./components/Hero";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Experience from "./components/Experience";
+import Contact from "./components/Contact";
 
 function App() {
-  // showHero = false means intro is playing
-  // showHero = true means hero is visible
-  const [showHero, setShowHero] = useState(false);
+  const [showPortfolio, setShowPortfolio] = useState(false);
 
   return (
-    <main className="relative">
-      {/* Intro plays first */}
-      {!showHero && <Intro onComplete={() => setShowHero(true)} />}
+    <main>
+      {!showPortfolio && <Intro onComplete={() => setShowPortfolio(true)} />}
 
-      {/* Hero fades in after intro */}
-      {showHero && (
+      {showPortfolio && (
         <div style={{ animation: "heroFadeIn 0.8s ease-out both" }}>
           <Hero />
+          <About />
+          <Skills />
+          <Projects />
+          <Experience />
+          <Contact />
         </div>
       )}
 
